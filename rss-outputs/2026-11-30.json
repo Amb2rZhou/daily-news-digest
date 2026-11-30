@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T16:45:17.124466+08:00",
+  "item_count": 1,
+  "feed_stats": {
+    "36氪 - 快讯": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "36氪 - 最新": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "IT之家": {
+      "status": "ok",
+      "total": 60,
+      "matched": 1
+    },
+    "PingWest 品玩": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "爱范儿": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "少数派 - 每日热榜": {
+      "status": "ok",
+      "total": 10,
+      "matched": 0
+    },
+    "新浪科技": {
+      "status": "ok",
+      "total": 15,
+      "matched": 0
+    },
+    "机器之心": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "雷科技": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "钛媒体": {
+      "status": "ok",
+      "total": 19,
+      "matched": 0
+    },
+    "华为 - 新闻中心": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "小米 - 新闻": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "XREAL - 官方博客": {
+      "status": "fail",
+      "error": "text/html; charset=utf-8 is not an XML media type"
+    },
+    "Road to VR": {
+      "status": "ok",
+      "total": 10,
+      "matched": 0
+    },
+    "UploadVR": {
+      "status": "ok",
+      "total": 64,
+      "matched": 0
+    },
+    "The Verge - AR/VR": {
+      "status": "ok",
+      "total": 0,
+      "matched": 0
+    }
+  },
+  "items": [
+    {
+      "feed_name": "IT之家",
+      "feed_category": "综合科技",
+      "feed_weight": 3,
+      "title": "集邦咨询：今年全球 AR 眼镜出货将达 131 万台，2030 年有望增至 3211 万台",
+      "summary": "IT之家 11 月 30 日消息，据集邦咨询发布的《2026 近眼显示市场趋势与技术分析》，2026 年全球 AR 眼镜出货量正式跨越百万台门槛，出货量将达 131 万台，同比增长 118.2%，并有望于 2030 年成长至 3211 万台。随着品牌加速产品布局，市场呈现产品定位分化、整机设计优化与 AI 生态整合三大趋势，带动光引擎与光波导供应链朝向技术创新、成本改善及量产规模扩张。IT之家从报告中获悉，2026 年 Meta 凭借 Meta Ray-Ban Display 的市场表现，预估将以约 20% 的出货占比持续领先全球 AR 眼镜市场。其余四大品牌包括 XREAL、Even Realities、Rokid 与 RayNeo，四者合计占全球出货量的 53.2%，显示 Meta 以外的品牌已逐步建立可观的市场规模，并通过不同的产品定位与销售策略，扩大 AR 眼镜的消费群体与应用场景。报告指出，整体而言，AR 眼镜产业正形成由市场需求、AI 生态与光学供应链相互推动的成长循环。随着产品定位分化与 AI 应用深化，将进一步带动全彩显示、光学效率及整机规格升级。从供应链角度观察，光引",
+      "url": "https://www.ithome.com/1/034/444.htm",
+      "published": "2026-11-30T07:19:41"
+    }
+  ]
+}
