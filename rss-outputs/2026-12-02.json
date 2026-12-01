@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T00:18:10.364751+08:00",
+  "item_count": 2,
+  "feed_stats": {
+    "36氪 - 快讯": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "36氪 - 最新": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "IT之家": {
+      "status": "ok",
+      "total": 60,
+      "matched": 2
+    },
+    "PingWest 品玩": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "爱范儿": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "少数派 - 每日热榜": {
+      "status": "ok",
+      "total": 10,
+      "matched": 0
+    },
+    "新浪科技": {
+      "status": "ok",
+      "total": 15,
+      "matched": 0
+    },
+    "机器之心": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "雷科技": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "钛媒体": {
+      "status": "ok",
+      "total": 18,
+      "matched": 0
+    },
+    "华为 - 新闻中心": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "小米 - 新闻": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "XREAL - 官方博客": {
+      "status": "fail",
+      "error": "text/html; charset=utf-8 is not an XML media type"
+    },
+    "Road to VR": {
+      "status": "ok",
+      "total": 10,
+      "matched": 0
+    },
+    "UploadVR": {
+      "status": "ok",
+      "total": 64,
+      "matched": 0
+    },
+    "The Verge - AR/VR": {
+      "status": "ok",
+      "total": 0,
+      "matched": 0
+    }
+  },
+  "items": [
+    {
+      "feed_name": "IT之家",
+      "feed_category": "综合科技",
+      "feed_weight": 3,
+      "title": "加拿大笨贼偷 Meta 雷朋联名智能眼镜，误触录像功能上传自拍照及整个盗窃过程",
+      "summary": "IT之家 12 月 1 日消息，据外媒 The Guardian 报道，加拿大一名窃贼近日在商店盗窃 Meta 雷朋联名智能眼镜时，疑似因不熟悉设备操作，意外触发了眼镜的录像功能，不仅将整个盗窃过程以第一人称视角记录下来，还拍下了自己的清晰正面影像，反而为警方调查提供了关键证据。IT之家参考报道获悉，加拿大南辛科警局（South Simcoe Police Service）于 11 月 27 日发布公开通缉信息。警方称，11 月 11 日晚 7 时 30 分左右，一名嫌疑人进入当地一家眼镜店，向店员表示希望试戴一副 Meta 雷朋联名智能眼镜。在试戴过程中，嫌疑人通过转移店员注意力的方式实施盗窃，趁机用一副高仿眼镜调换了店内商品，随后将假眼镜交还给店员，并若无其事地离开现场。事后，店员发现商品存在异常，于是通过与眼镜配对的设备查看相关记录，意外发现嫌疑人在试戴期间疑似误触录像按键，导致整个盗窃过程被完整记录下来。更令人意外的是，嫌疑人在假装试戴眼镜时，设备就已经开始录像。他对着镜子端详自己面容的画面也被一并保存，为警方提供了清晰的面部影像和案件证据。南辛科警局在发布寻人信息时也对此进行",
+      "url": "https://www.ithome.com/1/035/338.htm",
+      "published": "2026-12-01T13:57:12"
+    },
+    {
+      "feed_name": "IT之家",
+      "feed_category": "综合科技",
+      "feed_weight": 3,
+      "title": "PICO Space Pro 头显渲染图与规格曝光：采用独立计算单元设计、搭骁龙 8 Elite Gen 5 处理器",
+      "summary": "IT之家 12 月 1 日消息，PICO 下一代 VR 头显 Space Pro 将于明天发布，目前这款产品的更多渲染图及规格信息已被消息源 Nori 曝光，来源是 Muse Design Awards 多领域设计竞赛中一份公开展示的参赛资料。具体来看，这些渲染图主要重点展示了 Space Pro 的紧凑机身设计。这主要得益于设备采用的超薄 Pancake 光学镜片以及外接计算单元，后者能够将电池和计算硬件从头显主体中分离出来，从而减轻佩戴部分的重量。值得注意的是，Nori 最初发布的相关内容目前已经删除，据称是收到 DMCA（数字千年版权法）下架通知所致，Muse Design Awards 对应的参赛页面也已被设置为私人状态。不过，相关图片已经在网络上广泛传播，用户仍可以通过各种渠道找到。与此同时，Space Pro 的硬件规格也开始浮出水面。综合 Muse Design Awards 参赛资料和近期 Geekbench 跑分信息，Space Pro 头显头戴部分重量为 264 克，视场角达到 105°。其外接计算单元预计搭载高通骁龙 8 Elite Gen 5 处理器、Adren",
+      "url": "https://www.ithome.com/1/035/287.htm",
+      "published": "2026-12-01T10:49:01"
+    }
+  ]
+}
