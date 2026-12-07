@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T16:39:21.847920+08:00",
+  "item_count": 2,
+  "feed_stats": {
+    "36氪 - 快讯": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "36氪 - 最新": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "IT之家": {
+      "status": "ok",
+      "total": 60,
+      "matched": 2
+    },
+    "PingWest 品玩": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "爱范儿": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "少数派 - 每日热榜": {
+      "status": "ok",
+      "total": 10,
+      "matched": 0
+    },
+    "新浪科技": {
+      "status": "ok",
+      "total": 15,
+      "matched": 0
+    },
+    "机器之心": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "雷科技": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "钛媒体": {
+      "status": "ok",
+      "total": 20,
+      "matched": 0
+    },
+    "华为 - 新闻中心": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "小米 - 新闻": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "XREAL - 官方博客": {
+      "status": "fail",
+      "error": "text/html; charset=utf-8 is not an XML media type"
+    },
+    "Road to VR": {
+      "status": "ok",
+      "total": 10,
+      "matched": 0
+    },
+    "UploadVR": {
+      "status": "ok",
+      "total": 64,
+      "matched": 0
+    },
+    "The Verge - AR/VR": {
+      "status": "ok",
+      "total": 0,
+      "matched": 0
+    }
+  },
+  "items": [
+    {
+      "feed_name": "IT之家",
+      "feed_category": "综合科技",
+      "feed_weight": 3,
+      "title": "全新小米 AI 眼镜 Pro 登场：搭载 1/2.75″大底传感器、支持 4K 全场景录制，12 月 10 日发布",
+      "summary": "IT之家 12 月 7 日消息，据小米智能生态消息，全新小米 AI 眼镜 Pro 登场，定档 12 月 10 日晚 7 点发布。第一人称 Vlog 相机，搭载 1/2.75″大底传感器支持 4K 全场景录制，运动防抖画面稳定据IT之家此前报道，小米 AI 眼镜旗舰新品已于 12 月 3 日在官网开启 1 元预定。公众号“XR Vision”爆料称小米 AI 眼镜 Pro 外观与一代产品差别不大，支持 4 阵列麦克风 + 骨传导麦克风，采用 USB Type-C 接口充电。这款智能眼镜的升级核心是影像能力提升，搭载眼动追踪及 5000 万像素的摄像头。主控芯片或为 BES2800 及高通 AR1+，相比一代产品有望改进镜腿厚度、电池续航以及佩戴舒适度。作为参考，小米首款 AI 眼镜于去年 6 月发布，定价 1999 元起。该眼镜重约 40g，可选三种镜框，支持线下和线上配镜。该眼镜支持第一人称相机，搭载 12MP 镜头，可用于录制视频，搭配第三方 App 可视频通话、视频直播。小米 AI 眼镜还搭载开放式耳机，配有立体声双单元、五麦克风系统。▲ IT之家实拍：小米 AI 眼镜 | 融合超",
+      "url": "https://www.ithome.com/1/037/950.htm",
+      "published": "2026-12-07T06:07:42"
+    },
+    {
+      "feed_name": "IT之家",
+      "feed_category": "综合科技",
+      "feed_weight": 3,
+      "title": "1699 → 841 元：华为智能眼镜 2 国补直降，支持 AI 语音助手 + 双耳立体声 + 手势控制",
+      "summary": "华为智能眼镜 2 于 2023 年上市（至今无系列迭代新款），扬声器镜腿较上代更纤细，配备同向双振膜澎湃单元。各款售价如下（京东配镜服务低至 1 元）：无框光学镜 / 飞行员光学镜 / 方形半框光学镜首发价 1699 元，今日 841 元。钛空光学镜 / 圆框光学镜首发价 2299 元，今日 1172 元。方框太阳镜首发价 2299 元，今日 1189 元。京东华为 智能眼镜 2 多款可选国补后 841 元起直达链接外观方面，华为智能眼镜 2 新增了钛空、金丝两个新款式，前者采用仅重 4.7g 的 β 钛镜框，流线型浮空设计。后者采用 18K 镀金、时尚百搭细边框。此外，依然提供无框、飞行员和方形半框款式。华为智能眼镜 2 扬声器镜腿更纤细，镜腿最宽处降低 20%，仅 9.7mm；尾部最宽处降低 28%，仅 8.3mm。华为智能眼镜 2 业界首发同向双振膜澎湃单元，喇叭振幅提升 40%，媒体播放响度提升 30%。华为智能眼镜 2 支持多设备畅连，搭载 HarmonyOS 的手机、平板音频自如切换，兼容搭载 Android、iOS、Windows 系统设备，支持颈椎健康 2.0。续航方面",
+      "url": "https://www.ithome.com/1/037/949.htm",
+      "published": "2026-12-07T06:07:23"
+    }
+  ]
+}
