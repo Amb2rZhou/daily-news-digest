@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:13:26.453624+08:00",
+  "item_count": 2,
+  "feed_stats": {
+    "36氪 - 快讯": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "36氪 - 最新": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "IT之家": {
+      "status": "ok",
+      "total": 60,
+      "matched": 2
+    },
+    "PingWest 品玩": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "爱范儿": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "少数派 - 每日热榜": {
+      "status": "ok",
+      "total": 10,
+      "matched": 0
+    },
+    "新浪科技": {
+      "status": "ok",
+      "total": 15,
+      "matched": 0
+    },
+    "机器之心": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "雷科技": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "钛媒体": {
+      "status": "ok",
+      "total": 18,
+      "matched": 0
+    },
+    "华为 - 新闻中心": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "小米 - 新闻": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "XREAL - 官方博客": {
+      "status": "fail",
+      "error": "text/html; charset=utf-8 is not an XML media type"
+    },
+    "Road to VR": {
+      "status": "ok",
+      "total": 10,
+      "matched": 0
+    },
+    "UploadVR": {
+      "status": "ok",
+      "total": 64,
+      "matched": 0
+    },
+    "The Verge - AR/VR": {
+      "status": "ok",
+      "total": 0,
+      "matched": 0
+    }
+  },
+  "items": [
+    {
+      "feed_name": "IT之家",
+      "feed_category": "综合科技",
+      "feed_weight": 3,
+      "title": "《复仇者联盟 5：毁灭之日》电影彩蛋确认“VIP 特供”，仅在 Infinity Vision 场次放映",
+      "summary": "IT之家 12 月 17 日消息，游戏媒体 IGN 昨日（12 月 16 日）发布博文，经联系迪士尼确认《复仇者联盟 5：毁灭之日》电影片尾彩蛋仅在“无限视界”（Infinity Vision）场次放映，普通影厅的观众无法看到。在 X 平台只搜索到低画质彩蛋，且画面较抖IT之家查询公开资料，Infinity Vision 是迪士尼推出的高端大银幕（PLF）影厅认证，于 2026 年 4 月在 CinemaCon 上公布，要求影厅具备最大尺寸的银幕、激光放映和高品质沉浸式音频。该格式于 9 月随《复仇者联盟 4：终局之战》重映首次亮相，迪士尼公布的技术门槛如下：银幕宽度至少 45 英尺（IT之家注：约 13.7 米）。配备沉浸式音效（如杜比全景声）或 7.1 声道。亮度达到 2D 14 英尺朗伯、3D 6 英尺朗伯。全沉浸式 4D 和侧墙银幕也可能获得认证。官方新闻稿给出的规模是美国约 75 家、海外约 300 家候选影厅，目前没有明确证据显示中国内地影院已支持 Infinity Vision。在国内上映的《复仇者联盟 5：毁灭之日》电影目前以 IMAX 为主要高端格式。IT之家小伙伴记",
+      "url": "https://www.ithome.com/1/043/334.htm",
+      "published": "2026-12-17T04:43:52"
+    },
+    {
+      "feed_name": "IT之家",
+      "feed_category": "综合科技",
+      "feed_weight": 3,
+      "title": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务",
+      "summary": "IT之家 12 月 17 日消息，正如今年秋季早些时候官方所承诺的那样，Meta 的 AI 智能体 Muse 现已开始向 Meta 智能眼镜推送。该功能初期将以测试版（Beta）形式面向美国用户开放，允许智能眼镜佩戴者像在其他设备上一样，通过自然语音对话与 Muse 进行交互。该智能体将通过唤醒词激活，用户可以为自己的 Muse 自定义任意名称。此外，它还能访问用户在其他设备上的对话历史记录，并知晓当前已有哪些可用的连接器（第三方服务接口）。据IT之家了解，在引入 Muse 之前，Meta 的智能眼镜已经通过多模态和对话功能提供了 AI 辅助。但 Muse 带来了更强的个性化体验、跨设备的对话连续性，以及连接第三方服务的能力。今年 9 月，Meta 在年度 Connect 大会上宣布推出 Muse 时曾表示，该智能体可用于引导用户进行个性化锻炼、帮助记录饮食、预约服务或购买用户正在查看的商品等任务。虽然 Muse 在其他设备上也能完成这些任务，但在智能眼镜上的应用让用户能更便捷地通过 AI 与周围世界互动，无需再掏出手机与智能体对话或拍照。取而代之的是，Muse 能够直接调用眼镜的摄像",
+      "url": "https://www.ithome.com/1/043/311.htm",
+      "published": "2026-12-17T03:20:55"
+    }
+  ]
+}
