@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T13:39:55.848068+08:00",
+  "item_count": 2,
+  "feed_stats": {
+    "36氪 - 快讯": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "36氪 - 最新": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "IT之家": {
+      "status": "ok",
+      "total": 60,
+      "matched": 1
+    },
+    "PingWest 品玩": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "爱范儿": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "少数派 - 每日热榜": {
+      "status": "ok",
+      "total": 10,
+      "matched": 0
+    },
+    "新浪科技": {
+      "status": "ok",
+      "total": 15,
+      "matched": 0
+    },
+    "机器之心": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "雷科技": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "钛媒体": {
+      "status": "ok",
+      "total": 16,
+      "matched": 0
+    },
+    "华为 - 新闻中心": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "小米 - 新闻": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "XREAL - 官方博客": {
+      "status": "fail",
+      "error": "text/html; charset=utf-8 is not an XML media type"
+    },
+    "Road to VR": {
+      "status": "ok",
+      "total": 10,
+      "matched": 1
+    },
+    "UploadVR": {
+      "status": "ok",
+      "total": 64,
+      "matched": 0
+    },
+    "The Verge - AR/VR": {
+      "status": "ok",
+      "total": 0,
+      "matched": 0
+    }
+  },
+  "items": [
+    {
+      "feed_name": "IT之家",
+      "feed_category": "综合科技",
+      "feed_weight": 3,
+      "title": "明天考研首日：教育部呼吁广大考生诚信考试，强调严防利用 AI 大模型实施作弊",
+      "summary": "IT之家 12 月 18 日消息，2027 年全国硕士研究生招生考试将于 2026 年 12 月 19 日至 20 日举行。教育部会同国家教育统一考试工作部际联席会议各成员单位，召开研考安全工作视频会议、印发专项工作文件，全面动员部署考试安全工作，指导各地全面落实安全责任、落细工作举措，建强考试安防体系，加强对智能作弊设备检测，严防利用 AI 大模型实施作弊，加强宣传报道、政策解读、信息公开，做好考生服务，强化突发事件应急处置，提前防范化解安全风险，坚决守好考试安全、公平底线。目前，全国研考各项工作准备就绪。IT之家从教育部公告获悉，教育部提醒，全国硕士研究生招生考试是法律规定的国家考试。广大考生要严格遵守考规考纪，主动接受身份验证核查、安全检查和随身物品检查，不携带智能手机、智能手表、智能眼镜等违禁物品进入考场，不得代替他人或者让他人代替自己参加考试，不参与涉考违法犯罪活动。图源：Pexels对考试中违反考试管理规定和考场纪律，影响考试公平、公正的考生，一律按《中华人民共和国刑法》《中华人民共和国教育法》《最高人民法院、最高人民检察院关于办理组织考试作弊等刑事案件适用法律若干问题的解",
+      "url": "https://www.ithome.com/1/043/835.htm",
+      "published": "2026-12-18T01:33:55"
+    },
+    {
+      "feed_name": "Road to VR",
+      "feed_category": "海外AR/VR",
+      "feed_weight": 2,
+      "title": "Apple Reportedly Scales Back Vision Pro Sales as Store Availability Vanishes",
+      "summary": "According to a new report from Bloomberg&#8217;s Mark Gurman, Apple appears to be scaling back sales of Vision Pro, as availability of the $3,700 mixed reality headset has all but dried up in stores. The News As noted in the report, Vision Pro is no longer available to order for pickup at nearly all of [&#8230;]\nThe post Apple Reportedly Scales Back Vision Pro Sales as Store Availability Vanishes appeared first on Road to VR.",
+      "url": "https://roadtovr.com/apple-vision-pro-scaled-back-store-availablity-discontinued/",
+      "published": "2026-12-17T10:42:27"
+    }
+  ]
+}
