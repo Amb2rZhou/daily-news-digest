@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T14:34:55.061655+08:00",
+  "item_count": 1,
+  "feed_stats": {
+    "36氪 - 快讯": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "36氪 - 最新": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "IT之家": {
+      "status": "ok",
+      "total": 60,
+      "matched": 1
+    },
+    "PingWest 品玩": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "爱范儿": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "少数派 - 每日热榜": {
+      "status": "ok",
+      "total": 10,
+      "matched": 0
+    },
+    "新浪科技": {
+      "status": "ok",
+      "total": 15,
+      "matched": 0
+    },
+    "机器之心": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "雷科技": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "钛媒体": {
+      "status": "ok",
+      "total": 14,
+      "matched": 0
+    },
+    "华为 - 新闻中心": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "小米 - 新闻": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "XREAL - 官方博客": {
+      "status": "fail",
+      "error": "text/html; charset=utf-8 is not an XML media type"
+    },
+    "Road to VR": {
+      "status": "ok",
+      "total": 10,
+      "matched": 0
+    },
+    "UploadVR": {
+      "status": "ok",
+      "total": 64,
+      "matched": 0
+    },
+    "The Verge - AR/VR": {
+      "status": "ok",
+      "total": 0,
+      "matched": 0
+    }
+  },
+  "items": [
+    {
+      "feed_name": "IT之家",
+      "feed_category": "综合科技",
+      "feed_weight": 3,
+      "title": "智能眼镜面临全球范围监管“围堵”，多国针对隐私风险出台禁令或限制令",
+      "summary": "IT之家 12 月 25 日消息，据路透社报道，当地时间 24 日，荷兰法院下令 Meta 立即停止在当地销售智能眼镜，成为全球迄今对摄像头智能眼镜采取的影响范围最广的限制措施之一。随着 Meta 旗下 Ray-Ban 智能眼镜走向普及，各国政府、法院和监管机构开始审视其隐私风险。监管机构担心，佩戴者可能利用智能眼镜在他人毫不知情的情况下拍照、录像或录音。Meta 则为产品辩护，称智能眼镜能够为社会带来益处，并强调拍摄内容由用户自行决定，滥用产品的责任也应由用户承担。路透社列出了各国及地区围绕智能眼镜隐私与安全问题采取的主要行动，IT之家汇总如下。澳大利亚澳大利亚联邦政府 9 月表示，考虑禁止在政府办公场所使用带摄像头的智能眼镜，主要出于隐私和安全方面的担忧。英国英国政府 11 月宣布，考虑限制智能眼镜在部分场所的使用，以及向特定人群销售这类产品，以防止设备遭到滥用，并被用于针对妇女和女孩的暴力行为。目前，英格兰和威尔士的法院已禁止使用智能眼镜，英国电影院运营商也开始制定限制摄像头智能眼镜的规定。欧盟欧洲数据保护委员会 10 月指出，现有智能眼镜的录制指示灯往往无法让周围的人及时察觉，",
+      "url": "https://www.ithome.com/1/047/332.htm",
+      "published": "2026-12-25T03:09:36"
+    }
+  ]
+}
