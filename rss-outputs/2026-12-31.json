@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T14:56:43.635545+08:00",
+  "item_count": 1,
+  "feed_stats": {
+    "36氪 - 快讯": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "36氪 - 最新": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "IT之家": {
+      "status": "ok",
+      "total": 60,
+      "matched": 1
+    },
+    "PingWest 品玩": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "爱范儿": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "少数派 - 每日热榜": {
+      "status": "ok",
+      "total": 10,
+      "matched": 0
+    },
+    "新浪科技": {
+      "status": "ok",
+      "total": 15,
+      "matched": 0
+    },
+    "机器之心": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "雷科技": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "钛媒体": {
+      "status": "ok",
+      "total": 18,
+      "matched": 0
+    },
+    "华为 - 新闻中心": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "小米 - 新闻": {
+      "status": "fail",
+      "error": "<unknown>:2:0: syntax error"
+    },
+    "XREAL - 官方博客": {
+      "status": "fail",
+      "error": "text/html; charset=utf-8 is not an XML media type"
+    },
+    "Road to VR": {
+      "status": "ok",
+      "total": 10,
+      "matched": 0
+    },
+    "UploadVR": {
+      "status": "ok",
+      "total": 64,
+      "matched": 0
+    },
+    "The Verge - AR/VR": {
+      "status": "ok",
+      "total": 0,
+      "matched": 0
+    }
+  },
+  "items": [
+    {
+      "feed_name": "IT之家",
+      "feed_category": "综合科技",
+      "feed_weight": 3,
+      "title": "2027 年“国补”一文看懂：手机国家补贴没了但地区有，买电车等等党终于赚到",
+      "summary": "IT之家 12 月 31 日消息，2027 年“国补”政策终于落地，国家发展改革委、财政部于 12 月 28 日联合印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号），明确 2027 年“两新”政策继续实施，但消费品以旧换新的支持方向出现明显调整。国家发展改革委 12 月 30 日发文宣布，国家发展改革委会同有关部门，下达 2027 年第一批 400 亿元超长期特别国债支持消费品以旧换新资金，支持地方抓紧启动实施 2027 年以旧换新政策，更好满足元旦、春节假期群众消费需求。具体怎么补，买哪些更划算，IT之家已经探查到第一手消息，为大家带来 2027 最新攻略。手机国家补贴没了，但地区有据新闻联播解读，2027 年，冰箱、电视、手机等品类不再进入补贴范围。2027 年的补贴不再是广撒网的家电换新，而是精准落到了安全、适老和智能刚需上。比如厨房里的燃气安防配件、一级能效燃气灶具和热水器，卫生间的节水器具，还有给老人加装的扶手、淋浴椅等适老化改造；甚至是家庭清洁机器人（扫地、擦窗机器人）全都纳入支持范围，每件补贴 15%，最高补贴 5",
+      "url": "https://www.ithome.com/1/050/227.htm",
+      "published": "2026-12-31T05:03:09"
+    }
+  ]
+}
